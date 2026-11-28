@@ -34,7 +34,11 @@ Uygulama OpenAI hesabınızdaki en ucuz uygun modeli kendisi seçer: sırayla **
 3. **Analiz et**'e basın. Her PDF kendi penceresinde, bittiği anda görünür. Pencerenin başlığına tıklayarak açıp kapatabilirsiniz.
 4. Sonucu TXT olarak indirebilirsiniz.
 
-Her PDF 3 kez taranır: üç taramada da çıkan video kesin sayılır, bir ya da ikisinde çıkan video MANUEL KONTROL ile gösterilir. Büyük PDF'ler (30 MB üstü) otomatik küçültülür.
+## Nasıl çalışır
+
+Uygulama PDF'i yapay zekâya gönderir. Yapay zekâ PDF'teki konuları çıkarır ve BUders video başlıklarıyla eşleştirir. Videoların içeriği değil, yalnızca başlıkları ve bölüm adları kullanılır.
+
+Her PDF 3 kez taranır: üç taramada da çıkan video kesin sayılır, bir ya da ikisinde çıkan video **MANUEL KONTROL EDİN** ile gösterilir. Eksik video bırakmamak, birkaç fazla (ama işaretli) video göstermekten daha önemli sayılır. Büyük PDF'ler (30 MB üstü) otomatik küçültülür.
 
 ## Dosyalar
 
