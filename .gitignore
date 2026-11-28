@@ -1,0 +1,9 @@
+openai_anahtar.txt
+.streamlit/secrets.toml
+
+.venv/
+__pycache__/
+*.pyc
+
+calisma_gunlugu.jsonl
+sonuc_*.json
